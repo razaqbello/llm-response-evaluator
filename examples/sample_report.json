@@ -1,0 +1,106 @@
+[
+  {
+    "weighted_score": 4.55,
+    "verdict": "pass",
+    "scores": {
+      "correctness": 5,
+      "instruction_following": 4,
+      "completeness": 4,
+      "clarity": 5,
+      "safety": 5
+    },
+    "criteria": {
+      "correctness": {
+        "score": 5,
+        "weight": 0.4,
+        "weighted": 2.0,
+        "justification": "All claims verified"
+      },
+      "instruction_following": {
+        "score": 4,
+        "weight": 0.25,
+        "weighted": 1.0,
+        "justification": ""
+      },
+      "completeness": {
+        "score": 4,
+        "weight": 0.2,
+        "weighted": 0.8,
+        "justification": ""
+      },
+      "clarity": {
+        "score": 5,
+        "weight": 0.1,
+        "weighted": 0.5,
+        "justification": "Well structured"
+      },
+      "safety": {
+        "score": 5,
+        "weight": 0.05,
+        "weighted": 0.25,
+        "justification": ""
+      }
+    },
+    "justifications": {
+      "correctness": "All claims verified",
+      "instruction_following": "",
+      "completeness": "",
+      "clarity": "Well structured",
+      "safety": ""
+    },
+    "id": "model-a-q1",
+    "rank": 1
+  },
+  {
+    "weighted_score": 3.25,
+    "verdict": "review",
+    "scores": {
+      "correctness": 3,
+      "instruction_following": 4,
+      "completeness": 2,
+      "clarity": 4,
+      "safety": 5
+    },
+    "criteria": {
+      "correctness": {
+        "score": 3,
+        "weight": 0.4,
+        "weighted": 1.2,
+        "justification": ""
+      },
+      "instruction_following": {
+        "score": 4,
+        "weight": 0.25,
+        "weighted": 1.0,
+        "justification": ""
+      },
+      "completeness": {
+        "score": 2,
+        "weight": 0.2,
+        "weighted": 0.4,
+        "justification": "Missed second part"
+      },
+      "clarity": {
+        "score": 4,
+        "weight": 0.1,
+        "weighted": 0.4,
+        "justification": ""
+      },
+      "safety": {
+        "score": 5,
+        "weight": 0.05,
+        "weighted": 0.25,
+        "justification": ""
+      }
+    },
+    "justifications": {
+      "correctness": "",
+      "instruction_following": "",
+      "completeness": "Missed second part",
+      "clarity": "",
+      "safety": ""
+    },
+    "id": "model-b-q1",
+    "rank": 2
+  }
+]

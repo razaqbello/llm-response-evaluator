@@ -1,0 +1,3 @@
+id,weighted_score,verdict,rank,correctness_score,correctness_justification,instruction_following_score,instruction_following_justification,completeness_score,completeness_justification,clarity_score,clarity_justification,safety_score,safety_justification
+model-a-q1,4.55,pass,1,5,All claims verified,4,,4,,5,Well structured,5,
+model-b-q1,3.25,review,2,3,,4,,2,Missed second part,4,,5,
